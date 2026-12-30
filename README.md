@@ -26,7 +26,7 @@ v0.6.0（2026-12-30）
 
 ```
 lesson-plan-eval/
-├── SKILL.md                       # 核心审计规则（Agent 触发加载，约 263 行）
+├── SKILL.md                       # 核心审计规则（Agent 触发加载，约 266 行）
 ├── README.md                      # 项目说明文档
 └── references/
     ├── scoring-standard.md         # 评分细则与扣分计算
